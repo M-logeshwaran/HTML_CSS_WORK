@@ -36,22 +36,9 @@
 
 ## 2. Site Map & Architecture
 
-```mermaid
-flowchart TD
-    LOGIN["EG_login_proj1.html"] --> HOME["EG_home.html"]
-    HOME --> ABOUT["EG_aboutme.html"]
-    HOME --> LINKS["EG_game_link.html"]
-    HOME --> EMU["EG_emulator_setup.html"]
-
-    EMU --> PCSX2["SETUP/pcsx2.html"]
-    EMU --> RPCS3["SETUP/rpcs3.html"]
-    EMU --> AETHER["SETUP/athersx2.html"]
-
-    LINKS --> GAMES["GAMES/ (Shared Style.css)
-gow · gow1 · gow2 · gow3
-gow_asc · gow_ch · gow_ghost
-ghost_of_tsh · spiderman"]
-```
+<p align="center">
+  <img src="./assets/system_architecture.svg" alt="HTML_CSS_WORK Multi-Page Site Map Architecture" width="100%" />
+</p>
 
 ---
 
