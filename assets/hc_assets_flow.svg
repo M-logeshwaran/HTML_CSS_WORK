@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 185" width="1080" height="185" role="img" aria-label="CSS Variables and Asset Architecture">
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1080" height="185" rx="16" fill="#110b1c" stroke="#3b265c" stroke-width="1.4"/>
+  <text x="28" y="34" class="t" font-size="18" font-weight="700" fill="#e0f2fe">Pure CSS Styling Pattern (Zero JavaScript)</text>
+
+  <g transform="translate(28, 56)" font-family="Cascadia Code, Consolas, monospace">
+    <rect width="322" height="104" rx="11" fill="#231234" stroke="#a78bfa"/>
+    <text x="16" y="26" font-size="11" fill="#c4b5fd" font-weight="700">GAMES/Style.css (192 lines)</text>
+    <text x="16" y="50" font-size="10.5" fill="#fff">Custom properties drive carousels:</text>
+    <text x="16" y="70" font-size="10.5" fill="#fde68a">--speed   --img-width   --gap</text>
+    <text x="16" y="88" font-size="10" fill="#94a3b8">Shared across all 9 game pages</text>
+
+    <g transform="translate(346,0)"><rect width="322" height="104" rx="11" fill="#29140c" stroke="#f97316"/>
+    <text x="16" y="26" font-size="11" fill="#fdba74" font-weight="700">PROJ_1/image/ (34 files)</text>
+    <text x="16" y="50" font-size="10.5" fill="#fff">Shared cards &amp; console icons:</text>
+    <text x="16" y="70" font-size="10.5" fill="#ffedd5">PS2 • PS3 • PSP • Xbox • Nintendo</text>
+    <text x="16" y="88" font-size="10" fill="#94a3b8">Backgrounds &amp; cover artwork</text></g>
+
+    <g transform="translate(692,0)"><rect width="332" height="104" rx="11" fill="#0d2236" stroke="#38bdf8"/>
+    <text x="16" y="26" font-size="11" fill="#7dd3fc" font-weight="700">PROJ_1/GAMES/image/ (86 files)</text>
+    <text x="16" y="50" font-size="10.5" fill="#fff">6 screenshots per showcase page:</text>
+    <text x="16" y="70" font-size="10.5" fill="#e0f2fe">gow*_p1..p6 • ghost_tsh_p1..p6</text>
+    <text x="16" y="88" font-size="10" fill="#94a3b8">sp_p1..p6 • .jpg .png .webp .avif</text></g>
+  </g>
+</svg>

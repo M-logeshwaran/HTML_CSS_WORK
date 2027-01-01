@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 265" width="1120" height="265" role="img" aria-label="PROJ_1 multi-page website sitemap flow">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#94a3b8"/>
+    </marker>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1120" height="265" rx="16" fill="#110b1c" stroke="#3b265c" stroke-width="1.4"/>
+  <text x="28" y="34" class="t" font-size="18" font-weight="700" fill="#fce7f3">PROJ_1 Site Navigation Map (17 Connected HTML Pages)</text>
+
+  <!-- Links -->
+  <path d="M236,132 L310,74" stroke="#f97316" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M236,132 L310,132" stroke="#ec4899" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M236,132 L310,192" stroke="#38bdf8" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M566,74 L636,74" stroke="#f97316" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M566,132 L636,132" stroke="#ec4899" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M566,192 L636,192" stroke="#38bdf8" stroke-width="2" marker-end="url(#a)"/>
+
+  <circle r="4" fill="#fdba74"><animateMotion dur="1.8s" repeatCount="indefinite" path="M236,132 L310,74"/></circle>
+  <circle r="4" fill="#f9a8d4"><animateMotion dur="1.8s" begin="0.3s" repeatCount="indefinite" path="M236,132 L310,132"/></circle>
+  <circle r="4" fill="#7dd3fc"><animateMotion dur="1.8s" begin="0.6s" repeatCount="indefinite" path="M236,132 L310,192"/></circle>
+
+  <!-- Entry Home -->
+  <rect x="28" y="96" width="208" height="74" rx="12" fill="#231234" stroke="#ec4899" stroke-width="1.6"/>
+  <text x="44" y="122" class="c" font-size="10.5" fill="#f9a8d4">ENTRY PAGE</text>
+  <text x="44" y="145" class="t" font-size="15" font-weight="700" fill="#fff">EG_home.html</text>
+  <text x="44" y="162" class="c" font-size="10" fill="#cbd5e1">589L • 29 imgs</text>
+
+  <!-- Hub pages -->
+  <rect x="314" y="48" width="252" height="50" rx="10" fill="#29140c" stroke="#f97316"/>
+  <text x="330" y="72" class="t" font-size="13.5" font-weight="700" fill="#ffedd5">EG_game_link.html (902L)</text>
+  <text x="330" y="88" class="c" font-size="10" fill="#fdba74">Game directory + 22 links</text>
+
+  <rect x="314" y="108" width="252" height="50" rx="10" fill="#2a1126" stroke="#ec4899"/>
+  <text x="330" y="132" class="t" font-size="13.5" font-weight="700" fill="#fce7f3">EG_emulator_setup.html</text>
+  <text x="330" y="148" class="c" font-size="10" fill="#f9a8d4">Emulator hub (283L)</text>
+
+  <rect x="314" y="168" width="252" height="50" rx="10" fill="#0d2236" stroke="#38bdf8"/>
+  <text x="330" y="192" class="t" font-size="13.5" font-weight="700" fill="#e0f2fe">EG_aboutme.html (196L)</text>
+  <text x="330" y="208" class="c" font-size="10" fill="#7dd3fc">Creator profile &amp; contact</text>
+
+  <!-- Leaf groups -->
+  <rect x="640" y="48" width="450" height="50" rx="10" fill="#29140c" stroke="#f97316"/>
+  <text x="656" y="70" class="c" font-size="11.5" fill="#ffedd5" font-weight="700">GAMES/ (9 pages + shared Style.css + 86 images)</text>
+  <text x="656" y="87" class="c" font-size="10" fill="#fdba74">GOW (1,2,3,Asc,Chains,Ghost) • Ghost of Tsushima • Spider-Man</text>
+
+  <rect x="640" y="108" width="450" height="50" rx="10" fill="#2a1126" stroke="#ec4899"/>
+  <text x="656" y="130" class="c" font-size="11.5" fill="#fce7f3" font-weight="700">SETUP/ (3 step-by-step emulator guides)</text>
+  <text x="656" y="147" class="c" font-size="10" fill="#f9a8d4">athersx2.html • pcsx2.html • rpcs3.html</text>
+
+  <rect x="640" y="168" width="450" height="50" rx="10" fill="#0d2236" stroke="#38bdf8"/>
+  <text x="656" y="190" class="c" font-size="11.5" fill="#e0f2fe" font-weight="700">EG_login_proj1.html (115L)</text>
+  <text x="656" y="207" class="c" font-size="10" fill="#7dd3fc">Static demo login screen (links back to About Me)</text>
+
+  <text x="28" y="246" class="c" font-size="11" fill="#94a3b8">Live deployment URL (from WEB_SITE_link): https://loki458.neocities.org/EG_ver_2/EG_home</text>
+</svg>
